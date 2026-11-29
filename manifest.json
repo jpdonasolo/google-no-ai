@@ -1,0 +1,48 @@
+{
+    "manifest_version": 1,
+    "name": "Google -ai",
+    "description": "Automatically appends -ai to Google searches, with an on/off toggle. Only works on firefox.",
+    "version": "1.0",
+    "permissions": [
+        "webRequest",
+        "webRequestBlocking",
+        "storage"
+    ],
+    "host_permissions": [
+        "https://google.com/search*",
+        "https://*.google.com/search*"
+    ],
+    "action": {
+        "default_title": "Toggle -ai"
+    },
+    "commands": {
+        "toggle": {
+            "suggested_key": {
+                "default": "Alt+Shift+A"
+            },
+            "description": "Toggle -ai"
+        }
+    },
+    "background": {
+        "scripts": [
+            "background.js"
+        ]
+    },
+    "browser_specific_settings": {
+        "gecko": {
+            "id": "google-minus-ai@example.com"
+        }
+    },
+    "content_scripts": [
+        {
+            "matches": [
+                "https://google.com/search*",
+                "https://*.google.com/search*"
+            ],
+            "js": [
+                "content.js"
+            ],
+            "run_at": "document_start"
+        }
+    ]
+}
