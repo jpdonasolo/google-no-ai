@@ -4,8 +4,8 @@
     "description": "Automatically appends -ai to Google searches, with an on/off toggle. Only works on firefox.",
     "version": "1.0",
     "icons": {
-        "48": "icon.jpg",
-        "96": "icon.jpg"
+        "48": "icon-48.jpg",
+        "96": "icon-96.jpg"
     },
     "permissions": [
         "webRequest",
@@ -34,7 +34,12 @@
     },
     "browser_specific_settings": {
         "gecko": {
-            "id": "google-minus-ai@example.com"
+            "id": "google-minus-ai@example.com",
+            "data_collection_permissions": {
+                "required": [
+                    "none"
+                ]
+            }
         }
     },
     "content_scripts": [
