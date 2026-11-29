@@ -1,8 +1,12 @@
 {
-    "manifest_version": 1,
+    "manifest_version": 3,
     "name": "Google -ai",
     "description": "Automatically appends -ai to Google searches, with an on/off toggle. Only works on firefox.",
     "version": "1.0",
+    "icons": {
+        "48": "icon.jpg",
+        "96": "icon.jpg"
+    },
     "permissions": [
         "webRequest",
         "webRequestBlocking",
